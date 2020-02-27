@@ -1,5 +1,5 @@
-<h1>Tools Introduction</h1>
-<p>You can get to the tools from Kcanotify main pages.<br />&nbsp; &nbsp; &nbsp;<strong>&darr;</strong> This button<br /><img src="https://i.imgur.com/KwLFZVL.png" alt="Tools Introduction" width="350" height="467" /><br /><br /></p>
+<p>You can get to these tools from Kcanotify main pages.<br />&nbsp; &nbsp; &nbsp;<strong>&darr;</strong>&nbsp;By this button<br /><img src="https://i.imgur.com/KwLFZVL.png" alt="Tools Introduction" width="350" height="467" /></p>
+<p>&nbsp;<a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#1-fleet-info">[1]</a> <a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#2-ship-list">[2]</a> <a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#3equipment-list">[3]</a> <a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#4drop-log">[4]</a> <a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#5resource-log">[5]</a> <a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#6improvement-arsenal-chart">[6]</a> <a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#7exp-calculator">[7]</a> <a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction#8expedition-table">[8]</a></p>
 <h2>1. Fleet Info</h2>
 <p>It show the ships among with their status and equipments in a nice format.<br />So you can share your fleet/combined fleet with details to other admirals.<br />It also support export function. You can easily move the info to other supported tools.</p>
 <p><img src="https://i.imgur.com/36tu37y.png" alt="Fleet Info" width="350" height="567" /><br />Supported tools for export: <a href="http://kancolle-calc.net/deckbuilder.html" target="_blank" rel="noopener">DeckBuilder</a>&nbsp;&amp;&nbsp;<a href="https://nishikuma.net/ImgKCbuilder" target="_blank" rel="noopener">ImgKCbuilder</a><br />The codes can be copied to clipboard and there are much more online tools support it.<br />As long as the code format is supported. You can export it there.</p>
@@ -24,12 +24,9 @@
 <h2>8.Expedition Table</h2>
 <p>This table basicly provide the same infomation as the one in FleetView.<br />But is shown in a bigger table with extra detail like incomes.&nbsp;</p>
 <p><img src="https://i.imgur.com/sMkzbYM.png" alt="Expedition Table" width="350" height="369" /></p>
-<h2>Function Introduction</h2>
+<h3><a href="https://github.com/antest1/kcanotify/wiki">Home Page</a></h3>
 <ul style="list-style-type: square;">
 <li><a href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
-<li>
-<p><strong><a title="Tools_Introduction" href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction">Tools</a></strong></p>
-</li>
 <li>
 <p><a title="Settings_Introduction" href="https://github.com/antest1/kcanotify/wiki/Settings-Introduction"><strong>Settings</strong></a></p>
 </li>
