@@ -10,3 +10,16 @@
 ***
 
 <p>If you meet any problems or bugs, welcome to <a href="https://github.com/antest1/kcanotify/issues" target="_blank" rel="noopener">open an issue here</a>. Just make sure you have the newest version installed before doing that.</p>
+
+***
+
+<h3><a href="https://github.com/antest1/kcanotify/wiki">Home Page</a></h3>
+<ul style="list-style-type: square;">
+<li><a title="Kcanotify_Viewer" href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
+<li>
+<p><strong><a title="Tools_Introduction" href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction">Tools</a></strong></p>
+</li>
+<li>
+<p><a title="GotoBrowser" href="https://github.com/antest1/kcanotify/wiki/GotoBrowser"><strong>Usage with GotoBrowser</strong></a></p>
+</li>
+</ul>
