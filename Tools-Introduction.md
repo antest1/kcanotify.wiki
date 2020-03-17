@@ -26,7 +26,7 @@
 <p><img src="https://i.imgur.com/sMkzbYM.png" alt="Expedition Table" width="350" height="369" /></p>
 <h3><a href="https://github.com/antest1/kcanotify/wiki">Home Page</a></h3>
 <ul style="list-style-type: square;">
-<li><a href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
+<li><a title="Kcanotify_Viewer" href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
 <li>
 <p><a title="Settings_Introduction" href="https://github.com/antest1/kcanotify/wiki/Settings-Introduction"><strong>Settings</strong></a></p>
 </li>
