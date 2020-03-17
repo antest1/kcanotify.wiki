@@ -6,7 +6,7 @@
 <p>&nbsp;</p>
 <h2>Function Introduction</h2>
 <ul style="list-style-type: square;">
-<li><a href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
+<li><a title="Kcanotify_Viewer" href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
 <li>
 <p><strong><a title="Tools_Introduction" href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction">Tools</a></strong></p>
 </li>
