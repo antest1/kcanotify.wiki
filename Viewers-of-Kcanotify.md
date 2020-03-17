@@ -15,7 +15,7 @@
 <p>And here's all the viewers of Kcanotify.</p>
 <h3><a href="https://github.com/antest1/kcanotify/wiki">Home Page</a></h3>
 <ul style="list-style-type: square;">
-<li><strong><a href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction">Tools</a></strong></li>
+<li><strong><a title="Tools_Introduction" href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction">Tools</a></strong></li>
 <li>
 <p><a title="Settings_Introduction" href="https://github.com/antest1/kcanotify/wiki/Settings-Introduction"><strong>Settings</strong></a></p>
 </li>
