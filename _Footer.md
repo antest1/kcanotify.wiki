@@ -1,1 +1,1 @@
-FOOTER TEST
+<p><strong><img src="https://i.imgur.com/w2SnE3B.png" alt="KCA Banner" width="32" height="16" /> Kcanotify Wiki~<br /></strong>Pages maintained by XxJimmy122xX and will be updated enough to match up the app versions.<br />Last Update Date: 30/3/2020</p>
