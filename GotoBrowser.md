@@ -17,3 +17,16 @@
 <p>Active Mode allow SOCKS5 proxy in the advance network setting also allow users to switch between GotoBrowser and Official App without modifying the settings in Kcanotify everytime.</p>
 <p>Passive Mode let you use the two apps without sniffer(which is actually a internal VPN). And this save a lot of power for your device. (And don't heat up that much for some devices)</p>
 <p>So you just choose one that fit you the most and enjoy!</p>
+
+***
+
+<h3><a href="https://github.com/antest1/kcanotify/wiki">Home Page</a></h3>
+<ul style="list-style-type: square;">
+<li><a title="Kcanotify_Viewer" href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
+<li>
+<p><strong><a title="Tools_Introduction" href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction">Tools</a></strong></p>
+</li>
+<li>
+<p><a title="Settings_Introduction" href="https://github.com/antest1/kcanotify/wiki/Settings-Introduction"><strong>Settings</strong></a></p>
+</li>
+</ul>
