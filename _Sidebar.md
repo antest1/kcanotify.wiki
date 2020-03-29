@@ -9,6 +9,6 @@
 <p><a title="Settings_Introduction" href="https://github.com/antest1/kcanotify/wiki/Settings-Introduction"><strong>Settings Introduction</strong></a></p>
 </li>
 <li>
-<p><a title="GotoBrowser Related" href="https://github.com/antest1/kcanotify/wiki/GotoBrowser"><strong>GotoBrowser</strong></a></p>
+<p><a title="GotoBrowser" href="https://github.com/antest1/kcanotify/wiki/GotoBrowser"><strong>GotoBrowser Related</strong></a></p>
 </li>
 </ul>
