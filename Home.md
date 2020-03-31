@@ -1,6 +1,6 @@
 <p><img src="https://i.imgur.com/w2SnE3B.png" alt="Kcanotify_Banner" width="614" height="300" /></p>
 <h1>Welcome! This is the Kcanotify Wiki~</h1>
-<p>For the detail of this project you can read them in <a href="https://github.com/antest1/kcanotify/blob/master/README.md" target="_blank" rel="noopener">Github</a> &amp; <a href="http://swaytwig.com/kcanotify/" target="_blank" rel="noopener">Website</a>.</p>
+<p>For the detail of this project you can read them in <a href="https://github.com/antest1/kcanotify/blob/master/README.md" target="_blank" rel="noopener">Github</a> &amp; <a href="http://luckyjervis.com/kcanotify/" target="_blank" rel="noopener">Website</a>.</p>
 <p>The goal of this wiki is to teach users about all the tools of Kcanotify that can help with your gameplay.<br />We will also explain about the settings and functions you can use to enhance your experience.</p>
 <p>There will be enough pictures and explanations to help you understand in each sections.</p>
 <p>&nbsp;</p>
