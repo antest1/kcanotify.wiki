@@ -9,8 +9,10 @@
 <p>Battleview can show your fleet HP, equipments and map info(Nodes). It also come with all kind of situation notifications.</p>
 <p>And it updates though battles. So you can keep tracking about your fleet at anytime.<br /><img src="https://i.imgur.com/k0JLPhg.jpg" alt="BattleView3" width="249" height="140" />&nbsp;<img src="https://i.imgur.com/vJ0Apo2.jpg" alt="BattleView4" width="249" height="140" /></p>
 <p>Pressing the Node in top right concer of BattleView can bring up the Menu. You can check the current fleet info and quest list and get access to FleetView from here. The aerial combat info is also in here.<br /><img src="https://i.imgur.com/M34I6Du.jpg" alt="BattleViewMenu" width="320" height="180" /><img src="https://i.imgur.com/ynTdGzG.png" width="186" height="180" /></p>
-<p>***</p>
 <p>And here's all the viewers of Kcanotify.</p>
+
+***
+
 <h3><a href="https://github.com/antest1/kcanotify/wiki">Home Page</a></h3>
 <ul style="list-style-type: square;">
 <li><strong><a title="Tools_Introduction" href="https://github.com/antest1/kcanotify/wiki/Tools-Introduction">Tools</a></strong></li>
