@@ -4,7 +4,7 @@
 <p>The goal of this wiki is to teach users about all the tools of Kcanotify that can help with your gameplay.<br />We will also explain about the settings and functions you can use to enhance your experience.</p>
 <p>There will be enough pictures and explanations to help you understand in each sections.</p>
 <p>&nbsp;</p>
-<h2>Function Introduction</h2>
+<h2>Introduction</h2>
 <ul style="list-style-type: square;">
 <li><a title="Kcanotify_Viewer" href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
 <li>
