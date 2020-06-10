@@ -24,6 +24,9 @@
 <h2>8.Expedition Table</h2>
 <p>This table basicly provide the same infomation as the one in FleetView.<br />But is shown in a bigger table with extra detail like incomes.&nbsp;</p>
 <p><img src="https://i.imgur.com/sMkzbYM.png" alt="Expedition Table" width="350" height="369" /></p>
+
+***
+
 <h3><a href="https://github.com/antest1/kcanotify/wiki">Home Page</a></h3>
 <ul style="list-style-type: square;">
 <li><a title="Kcanotify_Viewer" href="https://github.com/antest1/kcanotify/wiki/Viewers-of-Kcanotify"><strong>Viewers of Kcanotify</strong></a></li>
